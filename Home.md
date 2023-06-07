@@ -1,2 +1,2 @@
-## Welcome to the RC-Car-Reborn wiki!
+Welcome to the RC-Car-Reborn wiki!
 This place contains every info you want to know about the RC car reborn
