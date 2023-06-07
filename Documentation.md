@@ -1,6 +1,18 @@
+
+## Get Camera Transition
+```
+API:getCameraTransition()
+``` 
+returns number
+* Returns a number ranging from 0 to 1, 0 being the camera is at the player head, 1 being the camera is at the RC car, this smoothly transitions. this can be used to add transitions to custom UI elements.
+---
 ## Register Wheel
-`RC:registerWheel(model_part, wheel_diameter, is_wheel_engine, steer_angle)`  
+```
+RC:registerWheel(model_part, wheel_diameter, is_wheel_engine, steer_angle)
+``` 
 Returns Void
+* Registers the givem model part to be a wheel.
+
 | Parameter       | Type      | Description                                                                                    |
 | --------------- | --------- | ---------------------------------------------------------------------------------------------- |
 | model_part      | modelPart | The model folder                                                                               |
