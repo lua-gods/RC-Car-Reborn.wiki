@@ -21,7 +21,8 @@ RC:registerWheel(models.RCcar.model.root.Wheel.BR,5,true)
 
 **the function parameters goes like this:**
 
-## RC:registerWheel(model_part, wheel_diameter, is_wheel_engine, steer_angle)
+## registerWheel
+`RC:registerWheel(model_part, wheel_diameter, is_wheel_engine, steer_angle)`
 | Parameter       | Type      | Description                                                                                    |
 | --------------- | --------- | ---------------------------------------------------------------------------------------------- |
 | model_part      | modelPart | The model folder                                                                               |
